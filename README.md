@@ -1,11 +1,7 @@
 <h1 align="center">Hi , I'm Pushpa</h1>
 <h3 align="center">Frontend Developer | DSA Enthusiast | Exploring Generative AI Tools</h3>
 
-- 🔭 I’m currently working on **SkillSphere **Educational Platform****
-
 - 🌱 I’m currently learning **MERN Stack ,AI**
-
-- 📫 Ask me about **javaScript, react**
 
 - 💬 How to reach me **https://linkedin.com/in/pushpa-25b142302)**
 
